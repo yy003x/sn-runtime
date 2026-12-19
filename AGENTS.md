@@ -6,6 +6,9 @@
 durable Run 的权威实现。Workbench 等调用方只能通过公开入口集成，不直接读写
 `${SN_CLI_HOME:-~/.sn}`。
 
+例外：`${SN_CLI_HOME:-~/.sn}/experience/` 归 sn-skills（跨工具经验沉淀底座）所有。
+Runtime 不读写、不清理、不迁移该子目录；升级、state reset 与 doctor 均不得触及它。
+
 执行面固定为：
 
 - `sn-cli <cli-profile-id>`：CLI Profile 的交互 TUI 调用，不创建 Session/Run；

@@ -3171,7 +3171,7 @@ SN_CLI_REPOSITORY
 未设置时默认：
 
 ```text
-yy003x/runtime
+yy003x/sn-runtime
 ```
 
 ### 10.7 `update upgrade-check`

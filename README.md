@@ -1,8 +1,8 @@
 # SN Runtime
 
-[![CI](https://github.com/yy003x/runtime/actions/workflows/ci.yml/badge.svg)](https://github.com/yy003x/runtime/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/yy003x/runtime?include_prereleases&display_name=release)](https://github.com/yy003x/runtime/releases)
-[![Go Report Card](https://goreportcard.com/badge/github.com/yy003x/runtime)](https://goreportcard.com/report/github.com/yy003x/runtime)
+[![CI](https://github.com/yy003x/sn-runtime/actions/workflows/ci.yml/badge.svg)](https://github.com/yy003x/sn-runtime/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/yy003x/sn-runtime?include_prereleases&display_name=release)](https://github.com/yy003x/sn-runtime/releases)
+[![Go Report Card](https://goreportcard.com/badge/github.com/yy003x/sn-runtime)](https://goreportcard.com/report/github.com/yy003x/sn-runtime)
 [![Go Version](https://img.shields.io/badge/Go-1.25-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
@@ -74,14 +74,14 @@ rejected rather than silently papered over.
 One-line install from a GitHub Release (no source build needed):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yy003x/runtime/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/yy003x/sn-runtime/main/install.sh | bash
 ```
 
 Or build from source (requires Go 1.25):
 
 ```bash
-git clone https://github.com/yy003x/runtime.git
-cd runtime
+git clone https://github.com/yy003x/sn-runtime.git
+cd sn-runtime
 make build sn-cli-build
 make install
 ```
